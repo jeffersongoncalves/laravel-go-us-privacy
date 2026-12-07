@@ -2,6 +2,10 @@
 
 # Laravel Go US Privacy
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-us-privacy?style=flat-square)](LICENSE.md)
+
 US state privacy laws (Virginia, Colorado, Connecticut, Texas, Oregon and the rest) core for [Laravel for Go](https://go.laravel.com): personal and sensitive data, the kind of sensitive data and whether a column is sold or used for targeted advertising or profiling, typed on each column; the rules of each state law (thresholds, deadlines, appeals, sensitive data, universal opt-out, assessments, minors, rights), the strictest combination of them and the visitor's state from the request, on top of the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine (inventory, export, anonymization, retention, audit log, consent ledger). California has its own suite: [laravel-go-ccpa](https://github.com/jeffersongoncalves/laravel-go-ccpa).
 
 Go port of [jeffersongoncalves/laravel-us-privacy](https://github.com/jeffersongoncalves/laravel-us-privacy).
